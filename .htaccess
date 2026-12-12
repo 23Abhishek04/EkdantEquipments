@@ -1,6 +1,5 @@
+
 RewriteEngine On
 
-# Redirect non-www to www and force HTTPS
-RewriteCond %{HTTPS} off [OR]
-RewriteCond %{HTTP_HOST} ^eepl\.co$ [NC]
-RewriteRule ^(.*)$ https://www.eepl.co/$1 [L,R=301]
+# No forced HTTPS or www redirects here.
+# Vercel handles HTTPS at its edge.
