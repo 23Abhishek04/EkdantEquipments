@@ -1,0 +1,3 @@
+<?php include 'header.php'; ?>
+<section class="eepl-hero"><div class="container"><div class="eepl-crumb"><a href="/index.php">Home</a> &nbsp;›&nbsp; Cart</div><h1>Your Shopping Cart</h1></div></section><section class="eepl-commerce-page"><div class="container"><div class="eepl-panel"><h2>Cart Items</h2><div data-cart-items><div class="eepl-empty">Loading your cart...</div></div><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px"><a class="eepl-outline-btn" href="/components/Products.php">Continue Shopping</a><a class="eepl-primary-btn" href="checkout.php">Proceed to Checkout</a></div></div></div></section>
+<?php include 'footer.php'; ?>

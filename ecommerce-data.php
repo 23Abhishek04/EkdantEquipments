@@ -1,0 +1,57 @@
+<?php
+/* EEPL catalogue links to the existing product information pages. Prices are intentionally omitted because the source site does not publish verified prices. */
+$eeplCollections = [
+ 'environmental-solutions' => ['name'=>'Environmental Solutions','description'=>'Advanced systems for cleaner air and a healthier environment.','image'=>'/assets/images/env-sol.jpg','icon'=>'fa-leaf','products'=>[
+  ['name'=>'Dust/Fume Extractor','slug'=>'dust-fume-extractor','path'=>'/Products/Environmental-Solutions/dust-fume-extractor.php','image'=>'/assets/images/DustFume-Extractors.png','description'=>'Industrial dust and fume extraction solutions.'],
+  ['name'=>'Wet Separator','slug'=>'wet-seprator','path'=>'/Products/Environmental-Solutions/wet-seprator.php','image'=>'/assets/images/wet separators.png','description'=>'Wet separation solutions for industrial applications.'],
+  ['name'=>'Oil Mist Collector','slug'=>'oil-mist-collector','path'=>'/Products/Environmental-Solutions/oil-mist-collector.php','image'=>'/assets/images/oilex-working.png','description'=>'Oil mist collection solutions for cleaner workplaces.'],
+  ['name'=>'Air Purifier','slug'=>'air-purifier','path'=>'/Products/Environmental-Solutions/air-purifier.php','image'=>'/assets/images/Air-Filter.png','description'=>'Air purification solutions.'],
+  ['name'=>'Industrial Vacuum Cleaners','slug'=>'ind-vacuum-cleaner','path'=>'/Products/Environmental-Solutions/ind-vacuum-cleaner.php','image'=>'/assets/images/vacuum-clean-ind.jpg','description'=>'Industrial-grade vacuum cleaning equipment.'],
+  ['name'=>'Accessories','slug'=>'accessories','path'=>'/Products/Environmental-Solutions/accessories.php','image'=>'/assets/images/accesories.jpg','description'=>'Accessories for environmental systems.']]],
+ 'cleaning-equipments' => ['name'=>'Cleaning Equipments','description'=>'High-performance cleaning machines for industrial and commercial use.','image'=>'/assets/images/scrubber.jpg','icon'=>'fa-truck','products'=>[
+  ['name'=>'Commercial Vacuum Cleaners','slug'=>'commercial-vacuum-cleaners','path'=>'/Products/Cleaning-Equipments/commercial-vacuum-cleaners.php','image'=>'/assets/images/vaccum-clean.jpeg','description'=>'Commercial cleaning equipment for demanding environments.'],
+  ['name'=>'Scrubbers','slug'=>'scrubbers','path'=>'/Products/Cleaning-Equipments/scrubbers.php','image'=>'/assets/images/scrubber.jpg','description'=>'Floor scrubbing solutions for commercial spaces.'],
+  ['name'=>'Sweepers','slug'=>'sweepers','path'=>'/Products/Cleaning-Equipments/sweepers.php','image'=>'/assets/images/sweepers.jpg','description'=>'Sweeping machines for efficient floor cleaning.'],
+  ['name'=>'High Pressure Jets','slug'=>'high-pressure-jets','path'=>'/Products/Cleaning-Equipments/high-pressure-jets.php','image'=>'/assets/images/jets.webp','description'=>'High-pressure cleaning equipment.'],
+  ['name'=>'Specialised Cleaning Equipments','slug'=>'carpet-cleaners','path'=>'/Products/Cleaning-Equipments/carpet-cleaners.php','image'=>'/assets/images/c-cleaner.png','description'=>'Specialised cleaning equipment.']]],
+ 'bio-degradable-natural-cleaning-agents' => ['name'=>'Bio-Degradable Natural Cleaning Agents','description'=>'Eco-friendly and effective cleaning solutions for sustainable operations.','image'=>'/assets/images/bi0-deg.png','icon'=>'fa-seedling','products'=>[
+  ['name'=>'Bio Handwash','slug'=>'bio-handwash','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/bio-handwash.php','image'=>'/assets/images/Bio-Handwash.jpg','description'=>'Biodegradable handwash solution.'],
+  ['name'=>'Bio Degreaser','slug'=>'bio-degreaser','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/bio-degreaser.php','image'=>'/assets/images/degrease.jpg','description'=>'Cleaning and degreasing solution.'],
+  ['name'=>'Stainless Steel Polish','slug'=>'steel-polish','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/steel-polish.php','image'=>'/assets/images/polish.jpg','description'=>'Stainless steel care and polishing product.'],
+  ['name'=>'Eco Glass Cleaner','slug'=>'glass-cleaner','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/glass-cleaner.php','image'=>'/assets/images/glass-cleaner.jpg','description'=>'Glass cleaning solution.'],
+  ['name'=>'Wooden Polish','slug'=>'wooden-polish','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/wooden-polish.php','image'=>'/assets/images/wooden-polish.jpg','description'=>'Wood surface care solution.'],
+  ['name'=>'Carpet Shampoo','slug'=>'carpet-shampoo','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/carpet-shampoo.php','image'=>'/assets/images/carpet-shampoo.jpg','description'=>'Carpet cleaning solution.'],
+  ['name'=>'Odour Neutralizer','slug'=>'odour-neutralizer','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/odour-neutralizer.php','image'=>'/assets/images/odour-nutri.jpg','description'=>'Odour neutralizing solution.'],
+  ['name'=>'Dish Wash Liquid','slug'=>'dish-wash-liq','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/dish-wash-liq.php','image'=>'/assets/images/dishwash.jpg','description'=>'Dish washing liquid.'],
+  ['name'=>'Laundry Liquid','slug'=>'laundry-liq','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/laundry-liq.php','image'=>'/assets/images/laundry.jpg','description'=>'Laundry cleaning liquid.'],
+  ['name'=>'Multi Purpose Eco Cleaner','slug'=>'multi-purpose-eco-cleaner','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/multi-purpose-eco-cleaner.php','image'=>'/assets/images/multipclean.jpg','description'=>'Multi-purpose eco cleaning solution.'],
+  ['name'=>'Hard Surface Cleaner','slug'=>'hard-surface-cleaner','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/hard-surface-cleaner.php','image'=>'/assets/images/hair-surface.jpg','description'=>'Hard surface cleaning solution.'],
+  ['name'=>'Carpet Stain Remover','slug'=>'carpet-stain-remover','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/carpet-stain-remover.php','image'=>'/assets/images/carpet-stain.jpg','description'=>'Carpet stain removal solution.'],
+  ['name'=>'Vikr Home Care Kit','slug'=>'vikr-homecare-kit','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/vikr-homecare-kit.php','image'=>'/assets/images/homekit.jpg','description'=>'Home care cleaning kit.'],
+  ['name'=>'Toilet & Bathroom Cleaner','slug'=>'toilet-bathroom-cleaner','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/toilet-bathroom-cleaner.php','image'=>'/assets/images/toilet-bathroom.jpg','description'=>'Toilet and bathroom cleaning solution.'],
+  ['name'=>'Mosquito Defence','slug'=>'mosquito-defence','path'=>'/Products/Bio-Degradable-Natural-Cleaning-Agents/mosquito-defence.php','image'=>'/assets/images/mosquito.png','description'=>'Mosquito defence product.']]],
+ 'lawn-garden-equipments' => ['name'=>'Lawn & Garden Equipments','description'=>'Reliable equipment for lawn care and garden maintenance.','image'=>'/assets/images/Garden-all.jpg','icon'=>'fa-seedling','products'=>[
+  ['name'=>'Chainsaws','slug'=>'chainsaws','path'=>'/Products/Lawn-Garden-Equipments/chainsaws.php','image'=>'/assets/images/chainsaw.png','description'=>'Garden and landscaping chainsaws.'],
+  ['name'=>'Brushcutters','slug'=>'trimmer-brushcutter','path'=>'/Products/Lawn-Garden-Equipments/trimmer-brushcutter.php','image'=>'/assets/images/trimmers.png','description'=>'Grass trimming and brushcutting equipment.'],
+  ['name'=>'Lawn Mowers','slug'=>'lawn','path'=>'/Products/Lawn-Garden-Equipments/lawn.php','image'=>'/assets/images/lawn.png','description'=>'Lawn maintenance equipment.'],
+  ['name'=>'Hedge Trimmer','slug'=>'hedge','path'=>'/Products/Lawn-Garden-Equipments/hedge.php','image'=>'/assets/images/alltrimmers.png','description'=>'Hedge trimming equipment.'],
+  ['name'=>'Pole Pruners','slug'=>'pole-pruners','path'=>'/Products/Lawn-Garden-Equipments/pole-pruners.php','image'=>'/assets/images/pole.png','description'=>'Pole pruning equipment.'],
+  ['name'=>'Blowers & Vacuum Shredders','slug'=>'blowers','path'=>'/Products/Lawn-Garden-Equipments/blowers.php','image'=>'/assets/images/blowers.png','description'=>'Blowers and vacuum shredders.'],
+  ['name'=>'KombiSystem & MultiSystem','slug'=>'kombi-multi','path'=>'/Products/Lawn-Garden-Equipments/kombi-multi.php','image'=>'/assets/images/Kombi.png','description'=>'Multi-purpose garden equipment systems.'],
+  ['name'=>'Mulching Lawn Mowers','slug'=>'mulching','path'=>'/Products/Lawn-Garden-Equipments/mulching.php','image'=>'/assets/images/Mulching lawn mowers.jpg','description'=>'Mulching lawn maintenance equipment.'],
+  ['name'=>'Tillers','slug'=>'tillers','path'=>'/Products/Lawn-Garden-Equipments/tillers.php','image'=>'/assets/images/Tillers.png','description'=>'Garden tilling equipment.'],
+  ['name'=>'Pressure Washers','slug'=>'pressure-washer','path'=>'/Products/Lawn-Garden-Equipments/pressure-washer.php','image'=>'/assets/images/pressure-washer.png','description'=>'Pressure washing equipment.'],
+  ['name'=>'Water Pumps','slug'=>'water-pump','path'=>'/Products/Lawn-Garden-Equipments/water-pump.php','image'=>'/assets/images/water-pump.png','description'=>'Water pumping equipment.'],
+  ['name'=>'Wet & Dry Vacuums','slug'=>'wet-dry-vacuum','path'=>'/Products/Lawn-Garden-Equipments/wet-dry-vacuum.php','image'=>'/assets/images/wet-dry.png','description'=>'Wet and dry vacuum equipment.'],
+  ['name'=>'Sweeping Machines','slug'=>'sweeping','path'=>'/Products/Lawn-Garden-Equipments/sweeping.php','image'=>'/assets/images/Sweeping.jpg','description'=>'Sweeping machines.'],
+  ['name'=>'Mistblowers & Sprayers','slug'=>'mistblowers-sprayers','path'=>'/Products/Lawn-Garden-Equipments/mistblowers-sprayers.php','image'=>'/assets/images/Mistblowers-sprayers.png','description'=>'Mistblowers and sprayers.'],
+  ['name'=>'Cut-off Machines','slug'=>'cutoff','path'=>'/Products/Lawn-Garden-Equipments/cutoff.php','image'=>'/assets/images/jets.jpg','description'=>'Cut-off machines.'],
+  ['name'=>'Earth Augers','slug'=>'earth-augers','path'=>'/Products/Lawn-Garden-Equipments/earth-augers.php','image'=>'/assets/images/earth-augers.png','description'=>'Earth augers for ground work.'],
+  ['name'=>'Garden Pruners','slug'=>'gradening','path'=>'/Products/Lawn-Garden-Equipments/gradening.php','image'=>'/assets/images/gardening-equipment.jpg','description'=>'Garden pruning equipment.']]],
+ 'construction-technology' => ['name'=>'Construction Technology','description'=>'Robust solutions and equipment for modern construction needs.','image'=>'/assets/images/jets.jpg','icon'=>'fa-helmet-safety','products'=>[
+  ['name'=>'Cut-off Machines','slug'=>'cutoff','path'=>'/Products/Lawn-Garden-Equipments/cutoff.php','image'=>'/assets/images/jets.jpg','description'=>'Cut-off equipment for construction applications.'],
+  ['name'=>'Earth Augers','slug'=>'earth-augers','path'=>'/Products/Lawn-Garden-Equipments/earth-augers.php','image'=>'/assets/images/earth-augers.png','description'=>'Earth augers for ground preparation.']]]
+];
+$eeplCollectionOrder = ['environmental-solutions','cleaning-equipments','bio-degradable-natural-cleaning-agents','lawn-garden-equipments','construction-technology'];
+function eepl_product_by_slug($slug) { global $eeplCollections; foreach ($eeplCollections as $key=>$collection) foreach ($collection['products'] as $product) if ($product['slug']===$slug) { $product['collection_key']=$key; $product['collection_name']=$collection['name']; return $product; } return null; }
+?>
